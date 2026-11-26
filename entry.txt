@@ -1,0 +1,1 @@
+HAUNTED: the last sysadmin died on call and still approves your change requests.
